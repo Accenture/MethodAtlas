@@ -665,7 +665,6 @@ public final class ScanOrchestrator {
         }
 
         @Override
-        @SuppressWarnings("PMD.UseObjectForClearerAPI")
         public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
                 List<String> tags, String displayName, AiMethodSuggestion suggestion) {
             if (accept.test(suggestion)) {
@@ -674,7 +673,6 @@ public final class ScanOrchestrator {
         }
 
         @Override
-        @SuppressWarnings("PMD.UseObjectForClearerAPI")
         public void recordWithSourcePath(String fqcn, String method, int beginLine, int loc, String contentHash,
                 List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourcePath) {
             if (accept.test(suggestion)) {

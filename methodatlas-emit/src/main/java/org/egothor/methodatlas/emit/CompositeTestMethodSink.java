@@ -45,7 +45,6 @@ public final class CompositeTestMethodSink implements TestMethodSink {
      * Forwards a record to every wrapped sink in order.
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion) {
         for (TestMethodSink sink : sinks) {
@@ -57,7 +56,6 @@ public final class CompositeTestMethodSink implements TestMethodSink {
      * Forwards a record, including its real source path, to every wrapped sink in order.
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void recordWithSourcePath(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourcePath) {
         for (TestMethodSink sink : sinks) {

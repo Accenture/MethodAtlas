@@ -193,11 +193,11 @@ public record AiOptions(boolean enabled, AiProvider provider, String modelName, 
      * @return resolved API key or {@code null} if none is available
      */
     public String resolvedApiKey() {
-        if (apiKey != null && !apiKey.isBlank()) {
-            return apiKey;
+        if (apiKey() != null && !apiKey().isBlank()) {
+            return apiKey();
         }
-        if (apiKeyEnv != null && !apiKeyEnv.isBlank()) {
-            String value = System.getenv(apiKeyEnv);
+        if (apiKeyEnv() != null && !apiKeyEnv().isBlank()) {
+            String value = System.getenv(apiKeyEnv());
             if (value != null && !value.isBlank()) {
                 return value;
             }

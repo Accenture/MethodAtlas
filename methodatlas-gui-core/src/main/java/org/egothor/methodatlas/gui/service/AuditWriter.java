@@ -17,6 +17,7 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.time.Clock;
 import java.time.LocalDateTime;
+import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HexFormat;
@@ -197,7 +198,7 @@ public final class AuditWriter {
      */
     public static void write(Path scannedDir, List<SavedEntry> entries,
             String operatorName) throws IOException {
-        write(scannedDir, entries, operatorName, Clock.systemDefaultZone());
+        write(scannedDir, entries, operatorName, Clock.system(ZoneId.systemDefault()));
     }
 
     /**

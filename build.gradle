@@ -84,6 +84,12 @@ pmd {
 
 tasks.withType(Pmd) {
     maxHeapSize = "512m"
+    // Supply the jrt-fs.jar of the JVM that runs PMD explicitly, so PMD
+    // resolves JDK classes against the same Java version and does not
+    // warn about guessing the platform jar for the auxiliary classpath.
+    classpath = classpath + files(javaLauncher.map {
+        it.metadata.installationPath.file('lib/jrt-fs.jar')
+    })
     reports {
         html.required = true
     }
@@ -640,6 +646,12 @@ subprojects {
         }
         tasks.withType(Pmd) {
             maxHeapSize = "512m"
+            // Supply the jrt-fs.jar of the JVM that runs PMD explicitly, so PMD
+            // resolves JDK classes against the same Java version and does not
+            // warn about guessing the platform jar for the auxiliary classpath.
+            classpath = classpath + files(javaLauncher.map {
+                it.metadata.installationPath.file('lib/jrt-fs.jar')
+            })
             reports {
                 html.required = true
             }

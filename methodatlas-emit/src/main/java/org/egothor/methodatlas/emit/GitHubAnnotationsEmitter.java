@@ -57,7 +57,6 @@ public final class GitHubAnnotationsEmitter implements TestMethodSink, RecordEmi
     }
 
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion) {
         recordWithSourcePath(fqcn, method, beginLine, loc, contentHash, tags, displayName, suggestion, null);
@@ -72,7 +71,6 @@ public final class GitHubAnnotationsEmitter implements TestMethodSink, RecordEmi
      * </p>
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void recordWithSourcePath(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourcePath) {
         String filePath = filePrefix + (sourcePath != null ? sourcePath : fqcn.replace('.', '/') + ".java");
@@ -173,7 +171,6 @@ public final class GitHubAnnotationsEmitter implements TestMethodSink, RecordEmi
     /**
      * Formats a GitHub Actions workflow command line.
      */
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public static String formatCommand(String level, String filePath, int beginLine,
             String title, String message) {
         StringBuilder cmd = new StringBuilder(128);

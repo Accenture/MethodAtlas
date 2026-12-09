@@ -116,7 +116,7 @@ final class ControlCoverageCollector implements TestMethodSink {
      * @param suggestion  optional AI classification
      */
     @Override
-    @SuppressWarnings({"PMD.UseObjectForClearerAPI", "PMD.AvoidInstantiatingObjectsInLoops"})
+    @SuppressWarnings("PMD.AvoidInstantiatingObjectsInLoops")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion) {
         List<String> sourceMappable = filterMappable(tags);

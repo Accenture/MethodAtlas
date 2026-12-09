@@ -203,7 +203,6 @@ public final class SarifEmitter implements TestMethodSink, RecordEmitter {
      * Buffers a single test method record.
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion) {
         recordWithSourcePath(fqcn, method, beginLine, loc, contentHash, tags, displayName, suggestion, null);
@@ -219,7 +218,6 @@ public final class SarifEmitter implements TestMethodSink, RecordEmitter {
      * </p>
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void recordWithSourcePath(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourcePath) {
         records.add(new ResultRecord(fqcn, method, beginLine, loc, contentHash, tags, displayName, suggestion,

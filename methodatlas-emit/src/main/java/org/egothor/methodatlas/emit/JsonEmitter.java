@@ -128,7 +128,6 @@ public final class JsonEmitter implements TestMethodSink, RecordEmitter {
      * </p>
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion) {
         record(fqcn, method, beginLine, loc, contentHash, tags, displayName, suggestion, null);
@@ -151,7 +150,6 @@ public final class JsonEmitter implements TestMethodSink, RecordEmitter {
      *                    record, or {@code null} when {@code -emit-source-root} is
      *                    not enabled
      */
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourceRoot) {
 

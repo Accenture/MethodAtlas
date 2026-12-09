@@ -45,7 +45,6 @@ public interface AiResponseListener {
      *                       response; {@code -1} when not reported by the
      *                       provider
      */
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     void onResponse(String contentHash, String fqcn,
             String prompt, String response,
             String modelId, int promptTokens, int responseTokens);

@@ -51,7 +51,6 @@ final class AiResponseArchive implements AiResponseListener {
      * @param responseTokens approximate response token count; {@code -1} when unknown
      */
     @Override
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     public void onResponse(String contentHash, String fqcn,
             String prompt, String response,
             String modelId, int promptTokens, int responseTokens) {

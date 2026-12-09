@@ -43,7 +43,6 @@ public interface TestMethodSink {
      *                    or {@code null} when AI enrichment is disabled or
      *                    unavailable for this class
      */
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     void record(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion);
 
@@ -70,7 +69,6 @@ public interface TestMethodSink {
      * @param sourcePath  forward-slash path of the source file relative to the scan
      *                    root, or {@code null} when unknown
      */
-    @SuppressWarnings("PMD.UseObjectForClearerAPI")
     default void recordWithSourcePath(String fqcn, String method, int beginLine, int loc, String contentHash,
             List<String> tags, String displayName, AiMethodSuggestion suggestion, String sourcePath) {
         record(fqcn, method, beginLine, loc, contentHash, tags, displayName, suggestion);

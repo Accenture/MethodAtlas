@@ -340,7 +340,7 @@ public final class TagEditorPanel extends JPanel {
         chip.setBorder(BorderFactory.createCompoundBorder(
                 BorderFactory.createLineBorder(bg.darker(), 1, true),
                 new EmptyBorder(2, 7, 2, 7)));
-        chip.putClientProperty("JComponent.roundRect", Boolean.TRUE);
+        chip.putClientProperty("JComponent.roundRect", true);
         return chip;
     }
 
